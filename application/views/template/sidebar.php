@@ -2,7 +2,7 @@
 <aside class="main-sidebar sidebar-dark-primary elevation-4">
   <!-- Brand Logo -->
   <a href="#" class="brand-link">
-    <h5 class="brand-text font-weight-light">ESANA</h5>
+    <h5 class="brand-text font-weight-light">YSANA</h5>
   </a>
 
   <div class="sidebar">
