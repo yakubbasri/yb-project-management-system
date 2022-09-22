@@ -106,7 +106,7 @@ table th, td
 }
 </style>
 
-<body class="hold-transition sidebar-mini">
+<body class="hold-transition sidebar-mini layout-navbar-fixed layout-footer-fixed layout-fixed">
 <div class="wrapper">
 
   <!-- Top Navigation -->
