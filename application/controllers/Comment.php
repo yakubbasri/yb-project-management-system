@@ -44,20 +44,28 @@ class Comment extends CI_Controller {
 
 		$result=$this->comment_m->addNewComment();
 
-		if($result){
-            $blast_result=$this->blast_form($_POST);
-
-            if($blast_result == 1){
+        if($result){
 			$this->session->set_flashdata('comment',1);
 			redirect('comment/getComment?task_id='.$task_id);
-            }else{
-                $this->session->set_flashdata('comment',3);
-                redirect('comment/getComment?task_id='.$task_id);
-            }
         }else{
             $this->session->set_flashdata('comment',2);
             redirect('comment/getComment?task_id='.$task_id);
         }
+
+		// if($result){
+        //     $blast_result=$this->blast_form($_POST);
+
+        //     if($blast_result == 1){
+		// 	$this->session->set_flashdata('comment',1);
+		// 	redirect('comment/getComment?task_id='.$task_id);
+        //     }else{
+        //         $this->session->set_flashdata('comment',3);
+        //         redirect('comment/getComment?task_id='.$task_id);
+        //     }
+        // }else{
+        //     $this->session->set_flashdata('comment',2);
+        //     redirect('comment/getComment?task_id='.$task_id);
+        // }
 	}
 
     public function daily_report(){

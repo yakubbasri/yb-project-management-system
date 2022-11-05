@@ -105,7 +105,7 @@
             <?php }if($this->session->flashdata('task')==4&&$this->session->flashdata('task')!=""){ ?>
                 <div class="alert alert-danger"><?php echo "Failed to update task"; ?></div>
             <?php } ?>
-
+            <div class="table-responsive-md">
             <table class="table table-bordered" id="task_table" style="margin-top: 1em">
                 <thead>
                     <tr>
@@ -161,6 +161,7 @@
                         <?php } ?>
                 </tbody>
             </table>
+            </div>
         </div>
         <!-- /.card-body -->
     </div>
