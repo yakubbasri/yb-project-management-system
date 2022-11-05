@@ -66,6 +66,7 @@
 
         <!-- /.card-header -->
         <div class="card-body">
+        <div class="table-responsive-md">
             <table class="table table-bordered" id="new_task_table" style="margin-top: 1em">
                 <thead>
                     <tr>
@@ -108,7 +109,8 @@
                         <?php } ?>
                 </tbody>
             </table>
-            <div style="margin-top: 1em;" class="pagination"><?= isset($pagination) ? $pagination : '' ?></div>
+        </div>
+        <div style="margin-top: 1em;" class="pagination"><?= isset($pagination) ? $pagination : '' ?></div>
         </div>
         <!-- /.card-body -->
     </div>

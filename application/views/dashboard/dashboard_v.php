@@ -131,6 +131,7 @@
               <div class="tab-content" id="custom-content-below-tabContent">
                 <?php if($var['role'] != 3){ ?>
                 <div class="tab-pane fade show active" id="custom-content-below-home" role="tabpanel" aria-labelledby="custom-content-below-home-tab">
+                <div class="table-responsive-md">
                   <table style="margin: 1em 0;" class="table table-bordered">
                     <thead>
                       <tr>
@@ -170,12 +171,14 @@
                     </tbody>
                   </table>
                 </div>
+                </div>
                 <?php } ?>
                 <?php if($var['role'] == 3){ ?>
                 <div class="tab-pane fade show active" id="custom-content-below-profile" role="tabpanel" aria-labelledby="custom-content-below-profile-tab">
                 <?php }else{?>
                 <div class="tab-pane fade" id="custom-content-below-profile" role="tabpanel" aria-labelledby="custom-content-below-profile-tab">
                 <?php } ?>
+                <div class="table-responsive-md">
                 <table style="margin: 1em 0;" class="table table-bordered">
                     <thead>
                       <tr>

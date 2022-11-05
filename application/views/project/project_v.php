@@ -123,7 +123,7 @@
             <?php }else if($this->session->flashdata('project')==6&&$this->session->flashdata('project')!=""){ ?>
                 <div class="alert alert-danger"><?php echo "Failed to delete project"; ?></div>
             <?php } ?>
-
+            <div class="table-responsive-md">
             <table class="table table-bordered" id="project_table" style="margin-top: 1em">
                 <thead>
                     <tr>
@@ -179,6 +179,7 @@
                         <?php } ?>
                 </tbody>
             </table>
+            </div>
             <div style="margin-top: 1em;" class="pagination"><?= isset($pagination) ? $pagination : '' ?></div>
         </div>
         <!-- /.card-body -->

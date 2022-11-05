@@ -43,10 +43,14 @@
 </head>
 
 <style>
-/* thead{
+thead{
   background-color: #0080ff;
   color: white;
-} */
+}
+
+.table-responsive-md{
+  overflow-x:auto;
+}
 
 table th, td
 {
